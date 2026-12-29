@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101a2d">
+  <meta name="description" content="Independent website, Google Workspace, and cloud service offerings. Bybit Pay checkout is coming soon.">
+  <title>Cloud Services | Websites, Workspace &amp; Cloud</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #172238;
+      background: #f5f7fb;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+      --navy: #101a2d;
+      --blue: #4268ef;
+      --muted: #64718a;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-width: 320px; }
+    a { color: inherit; }
+    .topbar { background: var(--navy); color: #fff; }
+    .topbar-inner, main, footer { width: min(1080px, calc(100% - 40px)); margin: 0 auto; }
+    .topbar-inner { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { display: flex; align-items: center; gap: 11px; font-size: 15px; font-weight: 750; letter-spacing: .01em; }
+    .brand-mark { width: 34px; height: 34px; display: grid; place-items: center; border-radius: 10px; background: #4268ef; font-size: 17px; }
+    .topbar a { color: #dce5fb; text-decoration: none; font-size: 14px; }
+    main { padding: 66px 0 74px; }
+    .eyebrow { color: var(--blue); font-size: 12px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+    h1 { max-width: 700px; margin: 13px 0 16px; color: var(--navy); font-size: clamp(38px, 7vw, 64px); line-height: 1.04; letter-spacing: -.055em; }
+    .intro { max-width: 650px; margin: 0; color: var(--muted); font-size: 18px; line-height: 1.7; }
+    .notice { margin: 36px 0 52px; padding: 19px 22px; display: flex; align-items: flex-start; gap: 14px; border: 1px solid #d6e0ff; border-radius: 14px; background: #edf2ff; }
+    .notice-icon { flex: 0 0 28px; width: 28px; height: 28px; display: grid; place-items: center; border-radius: 50%; background: #dce6ff; color: #294cce; font-weight: 800; }
+    .notice strong { display: block; margin: 1px 0 4px; color: #1d347f; font-size: 15px; }
+    .notice p { margin: 0; color: #44557e; font-size: 14px; line-height: 1.55; }
+    h2 { margin: 0 0 20px; color: var(--navy); font-size: 25px; letter-spacing: -.025em; }
+    .services { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+    .card { min-height: 242px; padding: 25px; border: 1px solid #e4e9f2; border-radius: 16px; background: #fff; box-shadow: 0 8px 26px rgb(22 39 74 / 4%); }
+    .card-icon { width: 42px; height: 42px; display: grid; place-items: center; border-radius: 12px; background: #eef2ff; color: #3154d5; font-size: 20px; }
+    .card h3 { margin: 18px 0 9px; color: var(--navy); font-size: 17px; }
+    .card p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.65; }
+    .fine-print { margin-top: 21px; color: #7b879b; font-size: 12px; line-height: 1.6; }
+    .bottom-note { margin-top: 52px; padding: 25px 28px; display: flex; align-items: center; justify-content: space-between; gap: 24px; border-radius: 16px; background: var(--navy); color: white; }
+    .bottom-note h2 { margin: 0 0 6px; color: white; font-size: 19px; }
+    .bottom-note p { margin: 0; color: #c2cbe0; font-size: 14px; line-height: 1.55; }
+    .pay-button { flex: 0 0 auto; padding: 12px 17px; border: 0; border-radius: 9px; background: #6a7897; color: #e2e7f1; font: inherit; font-size: 14px; font-weight: 700; cursor: not-allowed; }
+    footer { padding: 20px 0 30px; border-top: 1px solid #e2e7ef; color: #758198; font-size: 12px; line-height: 1.6; }
+    @media (max-width: 700px) {
+      .topbar-inner, main, footer { width: min(100% - 32px, 1080px); }
+      main { padding: 48px 0 54px; }
+      .services { grid-template-columns: 1fr; }
+      .card { min-height: 0; }
+      .bottom-note { align-items: flex-start; flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">C</span><span>Cloud Services</span></div>
+      <a href="#services">Explore services</a>
+    </div>
+  </header>
+  <main>
+    <p class="eyebrow">Websites · Workspace · Cloud</p>
+    <h1>Digital services, built around your work.</h1>
+    <p class="intro">Practical help with websites, Google Workspace, and cloud projects—from setup through ongoing support.</p>
+
+    <section class="notice" aria-labelledby="payment-status">
+      <span class="notice-icon" aria-hidden="true">i</span>
+      <div>
+        <strong id="payment-status">Bybit Pay checkout is not active yet</strong>
+        <p>Checkout will be enabled after merchant access and the secure server integration are configured. No payment is being requested or collected on this page.</p>
+      </div>
+    </section>
+
+    <section id="services" aria-labelledby="services-title">
+      <h2 id="services-title">Services</h2>
+      <div class="services">
+        <article class="card">
+          <span class="card-icon" aria-hidden="true">⌘</span>
+          <h3>Website setup</h3>
+          <p>Planning, building, and improving responsive websites for your project or business.</p>
+        </article>
+        <article class="card">
+          <span class="card-icon" aria-hidden="true">✉</span>
+          <h3>Google Workspace setup</h3>
+          <p>Help with Workspace onboarding, account configuration, and everyday productivity setup.</p>
+        </article>
+        <article class="card">
+          <span class="card-icon" aria-hidden="true">☁</span>
+          <h3>Cloud project support</h3>
+          <p>Technical guidance for cloud-hosted websites and related deployment tasks.</p>
+        </article>
+      </div>
+      <p class="fine-print">These service descriptions are starter examples. Update them to match the services you offer. This independent site is not affiliated with or endorsed by Google.</p>
+    </section>
+
+    <section class="bottom-note" aria-label="Payment availability">
+      <div>
+        <h2>Secure checkout is coming soon</h2>
+        <p>Bybit Pay will appear here only after merchant credentials and payment verification are set up securely on a server.</p>
+      </div>
+      <button class="pay-button" type="button" disabled aria-disabled="true">Bybit Pay unavailable</button>
+    </section>
+  </main>
+  <footer>Service scope, prices, and availability should be confirmed before work begins. Never enter payment credentials on this page.</footer>
+</body>
+</html>
